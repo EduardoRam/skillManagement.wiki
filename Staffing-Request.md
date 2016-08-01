@@ -1,0 +1,1 @@
+A Manager is instructed to fill a position o do the staffing for a new team in a variety of ways. For instance by e-mail, in a meeting, by a formal requisition. All of these business actions are represented as a Staffing request for the purposes of the System.
