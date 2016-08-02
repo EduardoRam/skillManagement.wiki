@@ -1,0 +1,1 @@
+The organizational roles within a project or operation.  ex. Developer, Data Analyst, Tester, GUI Designer etc.
