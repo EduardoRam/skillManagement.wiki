@@ -2,7 +2,6 @@ A Manager is instructed to fill a position o do the staffing for a new team in a
 
 A staffing request consists of:
 
-* A [[Staffing Request]] name.
 * The [[Project]] for whom the [[Staffing Request]] is indended if it exists.
 * The required [[Project Roles]] and its number.
 * The required skills for each role and their corresponding [[Proeficiency Level]].
